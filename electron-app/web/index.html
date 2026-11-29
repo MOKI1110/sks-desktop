@@ -1251,10 +1251,10 @@
                 if (typ === 'steel') steelValue += value;
             });
 
-            // Auto calculate Loading based on Gross MT * 330 & Unloading based on Gross MT * 355
+            // Auto calculate Loading & Unloading based on Gross MT * (300 + 18% GST)
             const grossWeightMt = grossWeight / 1000;
-            const calculatedLoading = Math.round(grossWeightMt * 330);
-            const calculatedUnloading = Math.round(grossWeightMt * 355);
+            const calculatedLoading = Math.round(grossWeightMt * 300 * 1.18);
+            const calculatedUnloading = Math.round(grossWeightMt * 300 * 1.18);
 
             const loadToggle = document.getElementById('loading-toggle').checked ? 'yes' : 'no';
             const unloadToggle = document.getElementById('unloading-toggle').checked ? 'yes' : 'no';
