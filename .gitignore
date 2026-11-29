@@ -32,4 +32,3 @@ dist-zip/
 *graft/
 /android-app/
 *graphify-out
-package-lock.json

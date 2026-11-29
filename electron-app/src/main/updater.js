@@ -2,8 +2,6 @@ const { BrowserWindow, dialog, ipcMain } = require('electron');
 const { autoUpdater } = require('electron-updater');
 const { IPC_CHANNELS } = require('../shared/constants');
 
-autoUpdater.forceDevUpdateConfig = true;
-
 let isManualUpdateCheck = false;
 
 function initUpdater() {
