@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+defaults:
+  run:
+    working-directory: electron-app
+
 jobs:
   release:
     name: Build Windows Release
@@ -24,6 +28,7 @@ jobs:
         with:
           node-version: 20
           cache: npm
+          cache-dependency-path: electron-app/package-lock.json
 
       - name: Install dependencies
         run: npm ci
